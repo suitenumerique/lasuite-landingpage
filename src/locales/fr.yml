@@ -295,7 +295,7 @@ et à collaborer avec vos partenaires sans effort."
   contact:
     title: 'Contactez-nous'
     description: 'Les équipes de Grist répondent à vos questions.'
-    success-feedback: 'Votre message a bien été envoyé, nous reviendrons vers vous très bientôt.'
+    cta: Contacter l’équipe
   footer:
     about:
       description: 'Grist est la solution collaborative qui simplifie la coopération, garantit la souveraineté de vos données et accélère la prise de décision.'
