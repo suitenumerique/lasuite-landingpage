@@ -6,7 +6,7 @@ const prodConfig: CmsConfig = {
   publish_mode: 'editorial_workflow',
   backend: {
     name: 'github',
-    repo: 'numerique-gouv/lasuite-landingpage',
+    repo: 'suitenumerique/lasuite-landingpage',
     branch: process.env.NEXT_PUBLIC_CMS_BRANCH,
     base_url: process.env.NEXT_PUBLIC_CMS_AUTH_URL,
     // let GitHub users without write access propose changes: the CMS works

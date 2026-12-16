@@ -43,7 +43,7 @@ const config: CmsCollection = {
       label: 'Contenu',
       name: 'body',
       widget: 'markdown',
-      hint: 'vous pouvez utiliser [**les variables suivantes**](https://github.com/numerique-gouv/lasuite-landingpage/blob/main/src/constant.ts) dans le contenu en les mettant entre accolades. Exemple : {CONTACT_EMAIL}.',
+      hint: 'vous pouvez utiliser [**les variables suivantes**](https://github.com/suitenumerique/lasuite-landingpage/blob/main/src/constant.ts) dans le contenu en les mettant entre accolades. Exemple : {CONTACT_EMAIL}.',
       i18n: true,
     },
   ],
