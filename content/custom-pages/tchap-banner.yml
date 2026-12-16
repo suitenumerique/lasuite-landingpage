@@ -12,6 +12,7 @@ de:
   link:
     label: ""
     url: https://tchap.gouv.fr
+  message: test
 en:
   enabled: false
   type: warning
