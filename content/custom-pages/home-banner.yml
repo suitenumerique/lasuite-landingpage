@@ -8,7 +8,9 @@ fr:
 de:
   enabled: true
   link:
+    label: En savoir plus
     url: https://lasuite.numerique.gouv.fr/resana-en-2027
+  message: Le modèle Resana évolue à compter de 2027
 en:
   enabled: true
   link:
