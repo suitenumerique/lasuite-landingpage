@@ -93,34 +93,38 @@ export const StatusBanner: React.FC<StatusBannerProps> = ({
     <section
       role="banner"
       aria-label={ariaLabels[type] || ariaLabels.default}
-      className={`w-full min-h-8 flex flex-row items-center justify-between gap-4 py-1 pr-1 pl-3 border-b border-[#DFE2EA] ${tone.banner}`}
+      className={`w-full min-h-8 border-b border-[#DFE2EA] ${tone.banner}`}
     >
-      <p className="flex-1 text-xs font-bold leading-4">{message}</p>
-      <div className="flex flex-row items-center gap-1 shrink-0">
-        {hasLink && (
-          <a
-            href={link!.url}
-            {...(!isMailto && {
-              target: '_blank',
-              rel: 'noopener noreferrer',
-            })}
-            className={buttonClasses}
-          >
-            <ExternalLinkIcon />
-            <span>{link!.label}</span>
-            {!isMailto && <span className="sr-only"> (nouvelle fenêtre)</span>}
-          </a>
-        )}
-        {dismissible && (
-          <button
-            type="button"
-            onClick={() => setDismissed(true)}
-            className={`${buttonClasses} w-6 justify-center`}
-            aria-label="Fermer la bannière"
-          >
-            <CloseIcon />
-          </button>
-        )}
+      <div className="max-w-container lg:max-w-[70em] m-auto flex flex-row items-center justify-between gap-4 py-1 pr-1 pl-3">
+        <p className="flex-1 text-xs font-bold leading-4">{message}</p>
+        <div className="flex flex-row items-center gap-1 shrink-0">
+          {hasLink && (
+            <a
+              href={link!.url}
+              {...(!isMailto && {
+                target: '_blank',
+                rel: 'noopener noreferrer',
+              })}
+              className={buttonClasses}
+            >
+              <ExternalLinkIcon />
+              <span>{link!.label}</span>
+              {!isMailto && (
+                <span className="sr-only"> (nouvelle fenêtre)</span>
+              )}
+            </a>
+          )}
+          {dismissible && (
+            <button
+              type="button"
+              onClick={() => setDismissed(true)}
+              className={`${buttonClasses} w-6 justify-center`}
+              aria-label="Fermer la bannière"
+            >
+              <CloseIcon />
+            </button>
+          )}
+        </div>
       </div>
     </section>
   )
