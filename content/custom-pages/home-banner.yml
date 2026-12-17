@@ -1,9 +1,21 @@
 fr:
-  enabled: false
+  enabled: true
   type: default
-en:
-  enabled: false
+  message: Le modèle Resana évolue à compter de 2027
+  link:
+    label: En savoir plus
+    url: https://lasuite.numerique.gouv.fr/resana-en-2027
 de:
-  enabled: false
+  enabled: true
+  link:
+    label: En savoir plus
+    url: https://lasuite.numerique.gouv.fr/resana-en-2027
+  message: Le modèle Resana évolue à compter de 2027
+en:
+  enabled: true
+  link:
+    url: https://lasuite.numerique.gouv.fr/resana-en-2027
 nl:
-  enabled: false
+  enabled: true
+  link:
+    url: https://lasuite.numerique.gouv.fr/resana-en-2027
