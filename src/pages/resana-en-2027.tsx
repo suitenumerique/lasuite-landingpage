@@ -39,7 +39,7 @@ const ROADMAP_MILESTONES = [
     date: 'Novembre 2026',
     description:
       "Dernière date pour passer commande via l'UGAP sur l'exercice 2026",
-    active: false,
+    active: true,
   },
   {
     date: '31 décembre 2026',
@@ -159,17 +159,31 @@ const WEBINAIRES_RESANA = [
       label: 'Accéder au replay',
     },
   },
+  // {
+  //   day: '4',
+  //   month: 'novembre',
+  //   time: '14h00 - 15h00',
+  //   tag: { label: 'Ouvert à tous', bg: '#E7F2FF', color: '#265EAA' },
+  //   title: "Resana : Prise en main de l'outil de migration",
+  //   description:
+  //     "Présentation du Migrateur et démonstration d'une migration, partage de la feuille de route. Revue des bonnes pratiques de migration. Session d'1h, avec un temps de questions-réponses.",
+  //   cta: {
+  //     type: 'replay',
+  //     href: 'https://4f0df3d6.sibforms.com/serve/MUIFANKG0_ld5UMjxXkIpSSwuPobeso3ylF7NbwLSEvd4yN5j3cyZIlbeJeNmppLboGRRTtSDPpnAYVI46LLETFkBlpFbCpon420Jd7Erfkt3Q-YnlpczqU6-jKa0unDzOG9ijz5i3i7DkcxyfWCfmhvPcMSld2JWN-crelixw9iDNrL9tXZgyrQJRKtFdFRl8C_EszUy71dUBgI',
+  //     label: "S'inscrire",
+  //   },
+  // },
   {
-    day: '4',
-    month: 'novembre',
+    day: '6',
+    month: 'janvier',
     time: '14h00 - 15h00',
     tag: { label: 'Ouvert à tous', bg: '#E7F2FF', color: '#265EAA' },
-    title: "Resana : Prise en main de l'outil de migration",
+    title: 'Resana : dernière ligne droite pour récupérer vos données',
     description:
-      "Présentation du Migrateur et démonstration d'une migration, partage de la feuille de route. Revue des bonnes pratiques de migration. Session d'1h, avec un temps de questions-réponses.",
+      'Vous souhaitez récupérer vos données Resana ? Le 6 janvier, l’équipe LaSuite vous accompagne dans les démarches et répond à vos questions.',
     cta: {
       type: 'register',
-      href: 'https://4f0df3d6.sibforms.com/serve/MUIFANKG0_ld5UMjxXkIpSSwuPobeso3ylF7NbwLSEvd4yN5j3cyZIlbeJeNmppLboGRRTtSDPpnAYVI46LLETFkBlpFbCpon420Jd7Erfkt3Q-YnlpczqU6-jKa0unDzOG9ijz5i3i7DkcxyfWCfmhvPcMSld2JWN-crelixw9iDNrL9tXZgyrQJRKtFdFRl8C_EszUy71dUBgI',
+      href: '/webinaires',
       label: "S'inscrire",
     },
   },
