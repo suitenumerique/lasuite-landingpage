@@ -224,15 +224,15 @@
       "items": [
         {
           "src": "visio/roadmap/permanentes.png",
-          "alt": "Créer des salles permanents"
+          "alt": "Créer des réunions récurrentes"
         },
         {
           "src": "visio/roadmap/moderation.png",
-          "alt": "Modérer les réunions"
+          "alt": "Modérer les réunions - Fonctionnalité implémentée"
         },
         {
           "src": "visio/roadmap/planification.png",
-          "alt": "Planifier depuis Outlook"
+          "alt": "Planifier depuis votre calendrier"
         },
         {
           "src": "visio/roadmap/physique.png",
