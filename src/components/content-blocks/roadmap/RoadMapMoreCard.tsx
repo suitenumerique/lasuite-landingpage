@@ -8,7 +8,11 @@ export const RoadMapMoreCard: React.FC<{ item: RoadMapItem }> = ({ item }) => (
   <li
     className={`md:col-span-2 bg-gray-025 overflow-hidden ${roadMapCardClasses} flex flex-col justify-center md:flex-row md:justify-between items-center min-h-24 px-6 py-4 relative`}
   >
-    <span className={labelClasses}>{item.alt}</span>
+    {item.title ? (
+      <h4 className={labelClasses}>{item.title}</h4>
+    ) : (
+      <span className={labelClasses}>{item.alt}</span>
+    )}
     {item.src && (
       <div
         aria-hidden="true"

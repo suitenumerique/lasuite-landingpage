@@ -1,5 +1,6 @@
 import React from 'react'
 import { Button } from '@/components/ui-kit-v2/Button'
+import { RoadMapCard } from './roadmap/RoadMapCard'
 import { RoadMapImageCard } from './roadmap/RoadMapImageCard'
 import { RoadMapMoreCard } from './roadmap/RoadMapMoreCard'
 import { RoadMapItem } from './roadmap/types'
@@ -59,6 +60,9 @@ export const RoadMap: React.FC<RoadMapData> = ({
             const key = `roadmap-${idx}`
             if (idx === items.length - 1) {
               return <RoadMapMoreCard key={key} item={item} />
+            }
+            if (item.title) {
+              return <RoadMapCard key={key} item={item} />
             }
             return <RoadMapImageCard key={key} item={item} />
           })}

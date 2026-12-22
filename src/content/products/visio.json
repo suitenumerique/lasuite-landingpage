@@ -223,24 +223,28 @@
       "content": "Feuille de route prévisionnelle, guidée par vos retours : prochaines sorties, améliorations et expérimentations.",
       "items": [
         {
-          "src": "visio/roadmap/permanentes.png",
-          "alt": "Créer des réunions récurrentes"
+          "title": "Créer des réunions récurrentes",
+          "variant": "brand",
+          "src": "visio/roadmap/permanentes-illustration.png"
         },
         {
-          "src": "visio/roadmap/moderation.png",
-          "alt": "Modérer les réunions - Fonctionnalité implémentée"
+          "title": "Modérer les réunions",
+          "titleWidth": "8em",
+          "status": "Implémenté",
+          "src": "visio/roadmap/moderation-illustration.png"
         },
         {
-          "src": "visio/roadmap/planification.png",
-          "alt": "Planifier depuis votre calendrier"
+          "title": "Planifier depuis votre calendrier",
+          "src": "visio/roadmap/planification-illustration.png"
         },
         {
-          "src": "visio/roadmap/physique.png",
-          "alt": "Relier une réunion à une salle physique"
+          "title": "Relier une réunion à une salle physique",
+          "titleWidth": "13em",
+          "src": "visio/roadmap/physique-illustration.png"
         },
         {
-          "src": "docs/roadmap/more.png",
-          "alt": "Et bien plus encore"
+          "title": "Et bien plus encore",
+          "src": "docs/roadmap/more.png"
         }
       ],
       "link": {

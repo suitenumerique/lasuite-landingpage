@@ -1,6 +1,10 @@
 export type RoadMapItem = {
   src?: string
   alt?: string
+  title?: string
+  titleWidth?: string
+  status?: string
+  variant?: 'brand' | 'default'
 }
 
 export const roadMapCardClasses =
