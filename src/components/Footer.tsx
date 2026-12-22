@@ -74,7 +74,7 @@ export const Footer = ({
             <div className="mt-2 md:mt-0 flex justify-end">
               <ExternalLink
                 href="https://numerique.gouv.fr"
-                aria-label="numerique.gouv.fr - Nouvelle fenêtre"
+                aria-label="numerique.gouv.fr - L'alliance du numérique de l'État"
               >
                 <Image
                   src="/numeriquegouv.png"
@@ -159,7 +159,7 @@ export const Footer = ({
                   <ExternalLink
                     href="https://github.com/suitenumerique/"
                     className={`border-grey-1 ${hover} gap-1 external-link-grey`}
-                    aria-label="GitHub LaSuite - Nouvelle fenêtre"
+                    aria-label="Code source - GitHub LaSuite"
                   >
                     <GitHubIcon
                       className="text-[14px] mr-1"
