@@ -364,17 +364,15 @@
       {
         "title": "Code source",
         "url": "https://github.com/tchapgouv",
-        "aria-label": "Github Tchap - Nouvelle fenêtre"
+        "aria-label": "Code source - Github Tchap"
       },
       {
         "title": "Statistiques",
-        "url": "https://stats.tchap.incubateur.net/public/dashboard/8c6560e3-c27a-487b-b242-eb1636912f1a",
-        "aria-label": "Nouvelle fenêtre"
+        "url": "https://stats.tchap.incubateur.net/public/dashboard/8c6560e3-c27a-487b-b242-eb1636912f1a"
       },
       {
         "title": "Etat des services",
-        "url": "https://status.tchap.numerique.gouv.fr",
-        "aria-label": "Nouvelle fenêtre"
+        "url": "https://status.tchap.numerique.gouv.fr"
       },
       {
         "title": "Modalités d’utilisation",
