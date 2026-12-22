@@ -1,6 +1,9 @@
 import React from 'react'
-import Image from 'next/image'
 import { Button } from '@/components/ui-kit-v2/Button'
+import { RoadMapCard } from './roadmap/RoadMapCard'
+import { RoadMapImageCard } from './roadmap/RoadMapImageCard'
+import { RoadMapMoreCard } from './roadmap/RoadMapMoreCard'
+import { RoadMapItem } from './roadmap/types'
 
 const ExternalLinkIcon = () => (
   <svg
@@ -17,11 +20,6 @@ const ExternalLinkIcon = () => (
     />
   </svg>
 )
-
-type RoadMapItem = {
-  src: string
-  alt: string
-}
 
 type RoadMapData = {
   title?: string
@@ -54,49 +52,21 @@ export const RoadMap: React.FC<RoadMapData> = ({
             <p className="text-gray-550 text-sm md:text-lg mb-12">{content}</p>
           )}
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-[10px] md:gap-8 mb-8">
+        <ul
+          role="list"
+          className="grid grid-cols-1 md:grid-cols-2 gap-[10px] md:gap-8 mb-8 list-none p-0 m-0"
+        >
           {items.map((item, idx) => {
-            const isLast = idx === items.length - 1
-
-            if (isLast) {
-              return (
-                <div
-                  key={`roadmap-${idx}`}
-                  className="md:col-span-2 bg-gray-025 border border-greyscale-100 shadow-[0_4px_10px_rgba(0,0,0,0.05)] rounded-lg overflow-hidden flex flex-col justify-center md:flex-row md:justify-between items-center h-24 px-6 relative"
-                >
-                  <span className="text-gray-850 font-bold text-base md:text-2xl z-10 relative text-center md:text-left">
-                    {item.alt}
-                  </span>
-                  <div
-                    className="absolute right-0 top-0 bottom-0 w-full md:w-1/2 opacity-30 md:opacity-100"
-                    style={{
-                      backgroundImage: `url(/assets/products/${item.src})`,
-                      backgroundPosition: 'center center',
-                      backgroundRepeat: 'no-repeat',
-                      backgroundSize: 'contain',
-                      transform: 'scale(3.5)',
-                    }}
-                  />
-                </div>
-              )
+            const key = `roadmap-${idx}`
+            if (idx === items.length - 1) {
+              return <RoadMapMoreCard key={key} item={item} />
             }
-
-            return (
-              <div
-                key={`roadmap-${idx}`}
-                className="bg-gray-025 border border-greyscale-100 shadow-[0_4px_10px_rgba(0,0,0,0.05)] rounded-lg overflow-hidden"
-              >
-                <Image
-                  src={`/assets/products/${item.src}`}
-                  alt={item.alt}
-                  width={600}
-                  height={320}
-                  className="w-full h-auto"
-                />
-              </div>
-            )
+            if (item.title) {
+              return <RoadMapCard key={key} item={item} />
+            }
+            return <RoadMapImageCard key={key} item={item} />
           })}
-        </div>
+        </ul>
         {link && link.url && link.title && (
           <div className="flex justify-center mt-12 md:mt-10">
             <Button
