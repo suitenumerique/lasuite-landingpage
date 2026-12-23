@@ -43,7 +43,8 @@ const core =
 const styles = {
   // base variants (brand by default)
   primary_brand: `${core} ${transition} font-medium text-brand-050 bg-brand-550 hover:bg-brand-650`,
-  secondary_brand: `${core} ${transition} font-medium bg-brand-100 text-brand-550 hover:bg-brand-150`,
+  // brand-550 on brand-100 is ~4.15:1. brand-600 matches the ui-kit secondary label and stays above 4.5:1 (RGAA 3.3).
+  secondary_brand: `${core} ${transition} font-medium bg-brand-100 text-brand-600 hover:bg-brand-150`,
   tertiary_brand: `${core} ${transition} font-medium text-brand-550 bg-transparent hover:bg-[#f2f5f4] active:bg-[#f2f5f4]`,
   tertiary_brand_bordered: `${core} ${transition} font-medium text-brand-550 bg-transparent border border-gray-150 hover:bg-[#f2f5f4] active:bg-[#f2f5f4]`,
   neutral_bordered: `${core} ${transition} font-medium text-gray-550 bg-transparent border border-gray-150 hover:bg-[#f2f5f4] active:bg-[#f2f5f4]`,
